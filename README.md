@@ -6,6 +6,7 @@
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Sukumar-Git/leetcode-solutions/tree/main/0002-add-two-numbers/) | Medium |
 | [0013-roman-to-integer](https://github.com/Sukumar-Git/leetcode-solutions/tree/main/0013-roman-to-integer/) | Easy |
+| [0050-powx-n](https://github.com/Sukumar-Git/leetcode-solutions/tree/main/0050-powx-n/) | Medium |
 | [0067-add-binary](https://github.com/Sukumar-Git/leetcode-solutions/tree/main/0067-add-binary/) | Easy |
 | [0069-sqrtx](https://github.com/Sukumar-Git/leetcode-solutions/tree/main/0069-sqrtx/) | Easy |
 | [0070-climbing-stairs](https://github.com/Sukumar-Git/leetcode-solutions/tree/main/0070-climbing-stairs/) | Easy |
@@ -158,6 +159,7 @@
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Sukumar-Git/leetcode-solutions/tree/main/0002-add-two-numbers/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/Sukumar-Git/leetcode-solutions/tree/main/0021-merge-two-sorted-lists/) | Easy |
+| [0050-powx-n](https://github.com/Sukumar-Git/leetcode-solutions/tree/main/0050-powx-n/) | Medium |
 | [0509-fibonacci-number](https://github.com/Sukumar-Git/leetcode-solutions/tree/main/0509-fibonacci-number/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
